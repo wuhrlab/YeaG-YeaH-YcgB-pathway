@@ -1,0 +1,32 @@
+{
+ "structure": "9QHD chain G (NorD)",
+ "marked_atoms": [
+  [
+   "463",
+   "CB"
+  ],
+  [
+   "463",
+   "CG"
+  ],
+  [
+   "463",
+   "OD1"
+  ],
+  [
+   "463",
+   "OD2"
+  ],
+  [
+   "465",
+   "CB"
+  ]
+ ],
+ "nord_midas_pixel": [
+  767.5,
+  518.0
+ ],
+ "angstrom_per_pixel": 0.13658,
+ "not_modelled": "S467 (residues 467-472)",
+ "ion": "none in the deposited coordinates"
+}

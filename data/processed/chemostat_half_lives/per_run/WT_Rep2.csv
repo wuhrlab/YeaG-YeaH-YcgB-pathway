@@ -1,0 +1,1305 @@
+Gene Symbol,Half_life_hrs,Subcellular Location
+aas,5.226250458, Cell inner membrane; Multi-pass membrane protein.
+accA,6.274889989, Cytoplasm.
+accB,6.471879324,Unknown
+accC,5.432109147,Unknown
+accD,5.505301341, Cytoplasm.
+aceA,3.481735878,Unknown
+aceE,5.790567977,Unknown
+aceF,5.587000634,Unknown
+ackA,5.758473037, Cytoplasm.
+acnA,5.020664503,Unknown
+acnB,4.402253905,Unknown
+acpP,6.344751654, Cytoplasm.
+acrA,5.705614305, Cell inner membrane 
+acrB,6.817107326, Cell inner membrane 
+add,5.062614864,Unknown
+adhE,4.416043803,Unknown
+adk,5.044145989, Cytoplasm 
+agp,5.564955484, Periplasm.
+ahpC,2.773789173, Cytoplasm 
+ahpF,3.841228262,Unknown
+aidB,10.23969662, Cytoplasm 
+alaS,5.445424528, Cytoplasm.
+aldA,4.068975169,Unknown
+allR,5.291474719,Unknown
+amiA,4.200711734, Periplasm 
+amn,4.820668346,Unknown
+amtB,5.160639687, Cell inner membrane; Multi-pass membrane protein.
+amyA,4.478746399, Cytoplasm 
+anmK,4.957248775,Unknown
+ansA,4.896067437, Cytoplasm.
+appA,6.205188109, Periplasm.
+arcA,4.366557731, Cytoplasm 
+arcB,4.269575223, Cell inner membrane 
+argA,3.87247646, Cytoplasm 
+argB,4.122161837, Cytoplasm 
+argD,5.490043825, Cytoplasm 
+argG,4.489676315, Cytoplasm 
+argH,4.370801557, Cytoplasm 
+argI,2.94708444, Cytoplasm 
+argP,5.640958642,Unknown
+argR,7.970068449, Cytoplasm.
+argS,5.135997797, Cytoplasm.
+argT,5.447531639, Periplasm.
+arnA,4.234624348,Unknown
+arnB,4.290272409,Unknown
+arnC,6.391182561, Cell inner membrane; Multi-pass membrane protein.
+aroA,4.612653245, Cytoplasm 
+aroB,4.735642972, Cytoplasm 
+aroC,5.685813497,Unknown
+aroD,4.949731514,Unknown
+aroG,3.897373361,Unknown
+aroH,4.904097092,Unknown
+aroK,6.471153487, Cytoplasm 
+aroP,5.729328741, Cell inner membrane; Multi-pass membrane protein.
+artI,6.209011396, Periplasm 
+artJ,6.126911867, Periplasm 
+artP,5.909498499, Cell inner membrane 
+asd,4.51112628,Unknown
+asmA,4.250161296, Periplasm 
+asnA,8.903508534, Cytoplasm.
+asnB,3.678259445,Unknown
+asnS,5.573834363, Cytoplasm.
+aspC,4.57056939, Cytoplasm.
+aspS,5.076376945, Cytoplasm.
+astA,3.037118403,Unknown
+astB,3.624680502,Unknown
+astC,3.988024267,Unknown
+astD,4.907987005,Unknown
+atpA,5.969464082, Cell inner membrane 
+atpB,8.312654244, Cell inner membrane 
+atpD,5.613602124, Cell inner membrane; Peripheral membrane protein.
+atpE,6.196418373, Cell inner membrane 
+atpF,6.469699755, Cell inner membrane 
+atpG,5.472415203, Cell inner membrane 
+atpH,6.709537975, Cell inner membrane 
+avtA,3.548554353, Cytoplasm 
+azoR,2.434301934,Unknown
+baeR,6.083952256, Cytoplasm 
+baeS,4.555982023, Cell inner membrane 
+barA,13.84215655, Cell inner membrane 
+basR,4.716514066, Cytoplasm 
+basS,4.511766274, Cell inner membrane; Multi-pass membrane protein.
+bcp,4.835849082,Unknown
+bcsB,5.528031457, Cell inner membrane; Single-pass type I membrane protein.
+betB,5.097591919,Unknown
+bfr,5.358329625,Unknown
+bglA,6.035537349,Unknown
+bglX,8.781163948, Periplasm.
+bioD,5.599064897,Unknown
+bioH,4.618450222, Cytoplasm 
+bipA,5.030050333,Unknown
+blc,6.961515125, Cell outer membrane; Lipid-anchor.
+btuB,6.403409852, Cell outer membrane 
+btuE,4.953310392, Periplasm 
+btuR,4.574362922, Cytoplasm.
+can,3.631878782,Unknown
+carA,10.54457653,Unknown
+carB,5.320646812,Unknown
+cbpA,4.963440063," Cytoplasm, nucleoid "
+cca,3.43227527,Unknown
+cdd,6.599746074,Unknown
+cfa,1.176248489, Cytoplasm.
+chpA,7.18255438,Unknown
+cld,5.72309432,Unknown
+clpA,1.357890025,Unknown
+clpB,4.967829556, Cytoplasm 
+clpP,5.901890718, Cytoplasm.
+clpX,1.910229205,Unknown
+cls,7.051080389,Unknown
+cmk,4.976168651, Cytoplasm.
+coaA,4.781877902, Cytoplasm 
+coaD,4.245460069, Cytoplasm 
+cobB,3.113842064, Cytoplasm 
+copA,5.066196064, Copper-exporting P-type ATPase: Cell inner membrane 
+corA,5.908850959, Cell inner membrane 
+corC,4.983008961,Unknown
+cpdA,5.778971194,Unknown
+cpdB,5.070680132, Periplasm 
+cpxR,3.858975001, Cytoplasm 
+creA,5.005607735,Unknown
+crl,3.086524449, Cytoplasm.
+crp,4.936821978,Unknown
+crr,5.006433199, Cytoplasm 
+cspC,2.703849897, Cytoplasm 
+cspE,2.448413936, Cytoplasm 
+csrA,5.438775246, Cytoplasm 
+cueO,6.922364845, Periplasm. Note=It is exported via the Tat pathway.
+cvrA,5.503743533, Cell inner membrane 
+cyaY,4.319803284,Unknown
+cycA,3.571547508, Cell inner membrane 
+cydA,6.23172202, Cell inner membrane 
+cydC,5.498451772, Cell inner membrane 
+cydD,5.598588922, Cell inner membrane 
+cyoA,5.101785405, Cell inner membrane 
+cyoB,6.885603392, Cell inner membrane 
+cysB,5.548576003, Cytoplasm.
+cysD,1.372230617,Unknown
+cysE,5.449188005, Cytoplasm.
+cysG,4.983025177,Unknown
+cysH,2.088448517, Cytoplasm.
+cysJ,4.240803253,Unknown
+cysK,5.354907835,Unknown
+cysM,3.840195439,Unknown
+cysN,2.262030965,Unknown
+cysP,5.915966405, Periplasm.
+cysS,5.571610237, Cytoplasm.
+dacA,6.306362479, Cell inner membrane; Peripheral membrane protein; Cytoplasmic side. Note=N-terminal lies in the periplasmic space.
+dacC,6.185995045, Cell inner membrane 
+dadA,2.192252936, Cell inner membrane 
+dadX,5.092057994,Unknown
+dam,4.403299716,Unknown
+damX,4.94025087, Cell inner membrane 
+dapA,3.911783445, Cytoplasm.
+dapB,5.174908324, Cytoplasm.
+dapD,4.830713499, Cytoplasm.
+dapE,4.855972195,Unknown
+dcd,3.966132099,Unknown
+dcp,5.295220663, Cytoplasm 
+dcrB,5.302358678, Periplasm.
+dcuB,5.308210163, Cell inner membrane; Multi-pass membrane protein.
+dcyD,6.53671854,Unknown
+ddlA,4.86128103, Cytoplasm.
+ddlB,3.656900074, Cytoplasm.
+ddpA,5.17944525, Periplasm 
+ddpD,2.766616277, Cell inner membrane 
+ddpF,4.933174186, Cell inner membrane 
+def,2.943342028,Unknown
+degP,5.700732245, Cell inner membrane 
+degQ,6.25468636, Periplasm 
+degS,6.44951022, Cell inner membrane 
+deoA,5.328142568,Unknown
+deoB,4.323710042, Cytoplasm.
+deoC,5.73898927, Cytoplasm 
+deoD,5.360281362,Unknown
+deoR,5.598203959,Unknown
+der,5.305507159,Unknown
+dfp,6.679337364,Unknown
+dgsA,4.924813999,Unknown
+dhaL,8.199274238, Cytoplasm 
+dicA,6.852273797,Unknown
+dkgA,5.452041138, Cytoplasm 
+dkgB,5.557372079, Cytoplasm 
+dksA,4.611632958, Cytoplasm 
+dld,5.62416232, Cell inner membrane 
+dmsD,3.914566021, Cell inner membrane 
+dnaB,4.966995481,Unknown
+dnaE,4.376435429, Cytoplasm.
+dnaJ,5.112364086, Cytoplasm.
+dnaK,4.662501023, Cytoplasm 
+dnaN,5.633826827, Cytoplasm 
+dnaX,4.55988144,Unknown
+dppA,5.848164483, Periplasm.
+dppD,5.852220554, Cell inner membrane 
+dppF,6.142380991, Cell inner membrane 
+dps,3.496222353," Cytoplasm, nucleoid."
+dsbA,5.327641463, Periplasm.
+dsbC,6.696384949, Periplasm 
+dsbG,5.211789475, Periplasm.
+dsdA,4.797250327,Unknown
+dusA,3.825269219,Unknown
+dut,5.328170437,Unknown
+dxr,3.607473422,Unknown
+dxs,6.156203797,Unknown
+ebgR,12.78706903,Unknown
+ecfK,5.756949782,Unknown
+eda,6.673461851, Cytoplasm 
+efp,4.599045642, Cytoplasm.
+elaA,3.296261358,Unknown
+elaB,6.453131485, Cell inner membrane 
+elbB,5.098166931,Unknown
+emrA,5.232397633, Cell inner membrane 
+eno,6.199802001," Cytoplasm, cytoskeleton. Secreted. Cell surface. Note=Fractions of enolase are present in both the cytoplasm and on the cell surface. As part of the bacterial cytoskeleton in the cytoplasm, is organized as extended coiled structures that wind around the cell, from one cell pole to the other. When covalently bound to the substrate at Lys-342, the inactive enolase is secreted, and remains attached to the cell surface."
+envC,7.266510425, Periplasm 
+erfK,6.401575637, Periplasm 
+eutB,5.67904567,Unknown
+eutC,2.821907525,Unknown
+eutL,5.749528743,Unknown
+fabA,5.199570531, Cytoplasm.
+fabB,5.376009025, Cytoplasm.
+fabD,5.129440561,Unknown
+fabF,5.519000841,Unknown
+fabG,5.228450907,Unknown
+fabH,5.214074357, Cytoplasm 
+fabI,5.386006731,Unknown
+fabR,5.83490564, Cytoplasm 
+fabZ,5.885265237, Cytoplasm.
+fadB,4.111228321,Unknown
+fadE,2.548840682,Unknown
+fadJ,7.16344411, Cytoplasm 
+fadL,5.802753243, Cell outer membrane 
+fbaA,5.129856441,Unknown
+fbaB,6.304459271, Cytoplasm 
+fbp,4.12818835, Cytoplasm 
+fdhD,4.925125276, Cytoplasm 
+fdhE,3.601624995, Cytoplasm.
+ffh,5.367671057, Cytoplasm. Note=The SRP-RNC complex is targeted to the cytoplasmic membrane.
+fic,4.036012006,Unknown
+fklB,4.286005717,Unknown
+fkpA,6.207335096, Periplasm.
+fliY,6.073303765,Unknown
+flu,6.148281711, Antigen 43: Periplasm 
+fmt,5.02240926,Unknown
+fnr,1.840881365, Cytoplasm 
+folA,4.650939855,Unknown
+folC,5.046848061,Unknown
+folD,5.614073214,Unknown
+folE,2.761781697,Unknown
+folP,4.129775779,Unknown
+folX,3.575191524,Unknown
+fpr,4.844466888, Cytoplasm 
+frdA,6.256210283,Unknown
+fre,5.50063647,Unknown
+frlR,7.553625797,Unknown
+frmA,6.281107669, Cytoplasm.
+frmR,5.692661573, Cytoplasm 
+frr,5.897608742, Cytoplasm.
+frsA,4.044283175,Unknown
+fruA,5.935770065, Cell inner membrane 
+fruK,4.997359582,Unknown
+ftn,4.694863033,Unknown
+ftsA,5.682351556, Cell inner membrane 
+ftsH,4.889814153, Cell inner membrane 
+ftsK,3.69875313, Cell inner membrane 
+ftsN,5.701765935, Cell inner membrane 
+ftsX,5.63626598, Cell inner membrane 
+ftsY,5.883407659, Cell inner membrane 
+ftsZ,2.062834967, Cytoplasm 
+fucU,7.51188141, Cytoplasm 
+fumA,3.470810138,Unknown
+fumC,5.059433319, Cytoplasm 
+fur,4.791536653, Cytoplasm.
+fusA,4.924362997, Cytoplasm.
+gabT,3.886851319,Unknown
+gadA,5.882076871,Unknown
+gadB,5.509310611, Cytoplasm 
+gadC,9.102412991, Cell inner membrane; Multi-pass membrane protein.
+galE,5.373186898,Unknown
+galM,5.49258504, Cytoplasm 
+galU,5.248225529,Unknown
+gapA,5.122608206, Cytoplasm 
+gcd,5.946379365, Cell inner membrane 
+gcvA,5.081787161, Cytoplasm.
+gcvP,4.631055546,Unknown
+gcvR,5.633913134, Cytoplasm.
+gdhA,3.139525088,Unknown
+ggt,5.795151759, Periplasm 
+gidA,3.891950288,Unknown
+glcB,4.438584841, Cytoplasm.
+gldA,4.481708055,Unknown
+glgA,6.119706374,Unknown
+glgB,6.781902405,Unknown
+glgC,5.783402165,Unknown
+glgP,6.369102626,Unknown
+glgX,5.852335262,Unknown
+glk,5.388614514, Cytoplasm.
+glmM,5.799899506,Unknown
+glmU,6.58381358, Cytoplasm 
+glnA,5.212855966, Cytoplasm 
+glnB,5.083468434,Unknown
+glnD,4.871910554,Unknown
+glnE,4.640087753,Unknown
+glnG,4.56578986, Cytoplasm 
+glnH,5.652066794, Periplasm 
+glnK,5.387345634,Unknown
+glnL,6.020996849, Cytoplasm 
+glnP,5.017056399, Cell inner membrane; Multi-pass membrane protein.
+glnQ,6.544458408, Cell inner membrane 
+glnS,5.656813675, Cytoplasm 
+gloA,5.590618703,Unknown
+gloB,5.091071132,Unknown
+glpK,5.669450319,Unknown
+glpR,5.779712909,Unknown
+glpX,4.794590502, Cytoplasm.
+gltA,4.163658355,Unknown
+gltB,4.669849617,Unknown
+gltD,5.462879572,Unknown
+gltI,5.618200451, Periplasm 
+gltJ,7.251864918, Cell inner membrane 
+gltK,5.215464632, Cell inner membrane 
+gltL,5.816865599, Cell inner membrane 
+gltX,5.19441578, Cytoplasm 
+glyA,4.552464072, Cytoplasm.
+glyS,5.375201658, Cytoplasm.
+gmhB,5.30970551, Cytoplasm 
+gmk,4.472912241, Cytoplasm.
+gnd,5.39643808,Unknown
+gnsA,7.049515473,Unknown
+gnsB,7.014298814,Unknown
+gntR,-19.79634061,Unknown
+gntY,3.520742077,Unknown
+gor,5.587899569, Cytoplasm.
+gph,2.647313245,Unknown
+gpmA,5.2255073,Unknown
+gpmI,4.640078572,Unknown
+gpsA,5.639984525, Cytoplasm 
+gpt,6.590792771, Cell inner membrane 
+greA,3.683292983,Unknown
+groL,5.657666321, Cytoplasm 
+groS,4.80744824, Cytoplasm 
+grpE,4.997885415, Cytoplasm 
+grxB,5.147871271,Unknown
+grxD,5.158101595, Cytoplasm 
+gshA,4.667373718,Unknown
+gshB,5.164339871,Unknown
+gsiA,4.061255749, Cell inner membrane 
+gsiB,6.425530372, Periplasm 
+gss,5.489622005,Unknown
+gst,4.553418701,Unknown
+guaA,4.941884834,Unknown
+guaB,4.924393606,Unknown
+guaC,5.263928588,Unknown
+gutQ,5.289021585,Unknown
+gyrA,5.562118032, Cytoplasm 
+hchA,5.023531682, Cytoplasm.
+hda,4.458963452,Unknown
+hdhA,4.048434683,Unknown
+helD,6.185676169,Unknown
+hemB,5.916168421,Unknown
+hemC,2.701856942,Unknown
+hemE,4.599840335, Cytoplasm 
+hemG,8.938621726,Unknown
+hemH,3.91371529, Cytoplasm.
+hemL,5.391229082, Cytoplasm 
+hemN,3.827365455, Cytoplasm 
+hemY,5.949491619, Cell inner membrane; Multi-pass membrane protein.
+hflC,5.654499907, Cell inner membrane 
+hflD,7.589848253,Unknown
+hflK,6.859009883, Cell inner membrane 
+hflX,4.458791633, Cytoplasm 
+hfq,5.757155007,Unknown
+hinT,5.493524744,Unknown
+hipA,4.794059988,Unknown
+hisA,5.288764699, Cytoplasm.
+hisB,5.075564258, Cytoplasm 
+hisC,4.260766329,Unknown
+hisD,5.034543331,Unknown
+hisF,4.989554072, Cytoplasm.
+hisG,3.245599835, Cytoplasm.
+hisH,4.67922696, Cytoplasm.
+hisJ,5.337275869, Periplasm.
+hisM,7.891993025, Cell inner membrane 
+hisP,5.666942869, Cell inner membrane; Peripheral membrane protein.
+hisS,4.719990669, Cytoplasm.
+hns,6.744393824," Cytoplasm, nucleoid "
+holC,5.096659248,Unknown
+hpf,4.415761688,Unknown
+hpt,4.08659135, Cytoplasm.
+hrpA,5.00255413,Unknown
+hscA,3.187716599,Unknown
+hscB,4.098251704,Unknown
+hslO,4.767587052, Cytoplasm.
+hslU,5.102232209, Cytoplasm.
+hslV,5.726520033, Cytoplasm.
+htpG,4.741724314, Cytoplasm 
+htpX,5.667012658, Cell inner membrane 
+htrG,5.539447597,Unknown
+htrL,6.902749134,Unknown
+hupA,6.64288401," Cytoplasm, nucleoid "
+hupB,6.5595714,Unknown
+iaaA,3.905901089,Unknown
+icd,4.717595884,Unknown
+iclR,5.854922052,Unknown
+ihfA,7.592014479," Cytoplasm, nucleoid "
+ihfB,5.627241346, Cytoplasm.
+ileS,5.086025682, Cytoplasm.
+ilvA,3.608317914,Unknown
+ilvC,4.324050075, Cytoplasm 
+ilvE,5.261449498,Unknown
+imp,6.524807202,Unknown
+infA,6.33534805, Cytoplasm 
+infB,5.073487831, Cytoplasm 
+iraP,6.336805101, Cytoplasm 
+iscA,1.461469465,Unknown
+iscR,1.496012195,Unknown
+iscS,2.818332006, Cytoplasm 
+iscU,2.008949932,Unknown
+ispA,4.500108522, Cytoplasm.
+ispB,2.951427684,Unknown
+ispF,4.521446119,Unknown
+ispG,4.301304476,Unknown
+ispH,2.964524515,Unknown
+ivy,6.063917377, Periplasm.
+katE,5.722149526, Cytoplasm 
+katG,3.704429394,Unknown
+kbl,3.544695992,Unknown
+kdgK,5.713277948,Unknown
+kdgR,5.35977352,Unknown
+kdpD,6.524799772, Cell inner membrane 
+kdsA,5.276819187, Cytoplasm.
+kdsB,4.830136066, Cytoplasm 
+kdsC,6.095422005,Unknown
+kdsD,4.777872548,Unknown
+kdtA,6.783740873,Unknown
+kefA,6.858453396,Unknown
+kefC,5.541346224, Cell inner membrane 
+ksgA,5.428628679,Unknown
+lacI,4.015507482,Unknown
+ldcC,4.945573468,Unknown
+ldhA,4.328812002,Unknown
+lepA,6.272085443, Cell inner membrane 
+lepB,7.222115839, Cell inner membrane 
+leuS,5.426335348, Cytoplasm.
+lexA,2.414177655,Unknown
+ligA,5.521914983,Unknown
+lipA,2.357041885, Cytoplasm.
+livF,5.309610184,Unknown
+livG,6.644177619,Unknown
+livJ,6.109203295, Periplasm.
+livK,6.093826228, Periplasm.
+lldD,3.932921701, Cell inner membrane 
+lnt,6.419838617, Cell inner membrane 
+lolA,5.964708731, Periplasm.
+lolB,10.0472263, Cell outer membrane; Lipid-anchor.
+lolC,5.545850183, Cell inner membrane; Multi-pass membrane protein.
+lolD,5.700199677, Cell inner membrane; Peripheral membrane protein.
+lolE,7.209433005, Cell inner membrane; Multi-pass membrane protein.
+lon,4.874501377, Cytoplasm.
+lpcA,5.054370123,Unknown
+lpd,5.438049665, Cytoplasm 
+lpp,7.0187449, Cell outer membrane 
+lpxA,6.191262843, Cytoplasm.
+lpxB,6.597226105,Unknown
+lpxD,5.803066361,Unknown
+lpxM,9.419444839, Cell inner membrane 
+lrp,5.581412813,Unknown
+ltaE,5.067144025,Unknown
+luxS,4.245196911,Unknown
+lysC,3.320240809,Unknown
+lysS,8.634392388, Cytoplasm.
+lysU,5.35763905, Cytoplasm.
+macA,5.741525827, Cell inner membrane 
+maeA,5.931397451,Unknown
+maeB,7.862518391,Unknown
+mak,5.03709346,Unknown
+malP,7.873250911,Unknown
+malQ,7.898230469, Cytoplasm.
+malY,5.920548929,Unknown
+manA,4.968158651, Cytoplasm 
+manX,5.76564902,Unknown
+manZ,5.983916611, Cell inner membrane 
+map,4.45642224,Unknown
+mdaB,3.355144227,Unknown
+mdh,4.545679411,Unknown
+mdoD,6.220314997,Unknown
+mdoG,6.034890587,Unknown
+mdoH,6.287861934, Cell inner membrane; Multi-pass membrane protein.
+mdtE,7.482293034, Cell inner membrane 
+menB,3.617407338,Unknown
+metA,2.608467846,Unknown
+metB,4.34901582, Cytoplasm.
+metC,6.892137499, Cytoplasm 
+metE,3.819736014,Unknown
+metF,3.205307054,Unknown
+metG,4.795164561, Cytoplasm.
+metH,4.275422433,Unknown
+metJ,6.157473903, Cytoplasm.
+metK,3.039577817, Cytoplasm 
+metL,4.624542981,Unknown
+metN,6.305905528, Cell inner membrane 
+metQ,5.74446574, Cell membrane 
+mfd,5.008557664, Cytoplasm 
+miaB,2.380892318, Cytoplasm 
+minC,5.57515682,Unknown
+minD,5.575679526, Cell inner membrane; Peripheral membrane protein.
+minE,3.611486092,Unknown
+mipA,6.228609551, Cell outer membrane 
+mltA,3.735127356, Cell outer membrane; Lipid-anchor.
+mmuP,4.980908367, Cell inner membrane 
+mnmA,5.33738786, Cytoplasm.
+moaB,5.230499566,Unknown
+moaC,4.335825989,Unknown
+moaD,5.998068404,Unknown
+moaE,4.273796301,Unknown
+mobA,3.84450379, Cytoplasm.
+mobB,4.827545663,Unknown
+modA,8.613726408, Periplasm 
+modE,6.44507429, Cytoplasm 
+modF,6.765183486, Cell inner membrane 
+moeA,5.037231811,Unknown
+mog,6.203327011,Unknown
+mpl,4.57570276, Secreted.
+mppA,5.236003073, Periplasm.
+mraW,5.333058053,Unknown
+mraZ,5.338418837," Cytoplasm, nucleoid "
+mrcA,5.640108171, Cell inner membrane 
+mrcB,6.169378378, Cell inner membrane; Single-pass type II membrane protein.
+mreB,5.899495115,Unknown
+mrp,4.883063118,Unknown
+msbA,5.237832804, Cell inner membrane 
+mscL,5.546940626, Cell inner membrane 
+mscS,5.385763483, Cell inner membrane 
+msrA,3.798484123,Unknown
+msrB,3.848276873,Unknown
+msyB,4.339330869,Unknown
+mtlA,5.721378951, Cell inner membrane 
+mtlD,5.473501359,Unknown
+mug,5.419274456, Cytoplasm 
+mukB,4.951460445," Cytoplasm, nucleoid "
+mukE,7.717018532," Cytoplasm, nucleoid. Note=Restricted to the nucleoid region."
+mukF,5.434955384," Cytoplasm, nucleoid. Note=Restricted to the nucleoid region."
+murB,4.040697535, Cytoplasm 
+murC,8.392153119, Cytoplasm 
+murD,5.519462166, Cytoplasm.
+murE,4.55340614, Cytoplasm 
+murF,5.18307808, Cytoplasm 
+murG,6.812733565, Cell inner membrane 
+murI,4.307222502,Unknown
+mutL,5.226954426,Unknown
+mutS,5.285640652,Unknown
+mviM,6.090157994,Unknown
+nac,0.873187584,Unknown
+nadB,4.032823633, Cytoplasm.
+nadC,4.391610663,Unknown
+nadE,5.337663536,Unknown
+nadR,6.967425918, Cell membrane; Peripheral membrane protein. Cytoplasm 
+nagA,5.808865434,Unknown
+nagB,4.805236888,Unknown
+nagC,3.70480571,Unknown
+nagD,6.812347551,Unknown
+nagE,3.667247262, Cell inner membrane 
+nagK,4.830248734,Unknown
+nagZ,3.94562934, Cytoplasm.
+narG,12.40552306, Cell membrane; Peripheral membrane protein.
+narL,4.907954041,Unknown
+narP,2.898583219,Unknown
+narX,3.834327854, Cell inner membrane 
+narY,6.340438064, Cell membrane; Peripheral membrane protein.
+narZ,7.250335771, Cell membrane; Peripheral membrane protein.
+ndh,5.417451099, Cell membrane.
+ndk,3.995388249, Cytoplasm 
+nfi,3.381778432, Cytoplasm.
+nfnB,2.620321166,Unknown
+nfo,2.561640042,Unknown
+nfsA,4.526790903,Unknown
+nhaA,4.097924244, Cell inner membrane; Multi-pass membrane protein.
+nhaB,6.603169391, Cell inner membrane 
+nlpA,5.862572397, Cell inner membrane; Lipid-anchor.
+nlpB,5.612520644,Unknown
+nlpD,7.736275875, Cell inner membrane 
+nlpE,124.9302968, Cell outer membrane 
+nlpI,6.725320533, Cell membrane; Lipid-anchor.
+nrdA,4.994733768,Unknown
+nrdB,4.40893349,Unknown
+nrdR,5.010206782,Unknown
+nsrR,6.293703662,Unknown
+nudC,4.978798395,Unknown
+nudE,6.331022301,Unknown
+nudF,4.652012144,Unknown
+nuoA,5.850146227, Cell inner membrane 
+nuoB,6.353894403, Cell inner membrane; Peripheral membrane protein; Cytoplasmic side.
+nuoC,6.347476273,Unknown
+nuoE,6.316603654,Unknown
+nuoF,5.188536909,Unknown
+nuoG,5.366738149,Unknown
+nuoH,7.56072976, Cell inner membrane; Multi-pass membrane protein.
+nuoI,6.406923039, Cell inner membrane 
+nuoM,6.665767141, Cell inner membrane; Multi-pass membrane protein.
+nusA,5.687304783, Cytoplasm 
+nusB,5.869083528,Unknown
+nusG,4.978347246,Unknown
+obgE,3.068391699, Cytoplasm 
+ogt,6.902211115, Cytoplasm 
+ompA,5.831240329, Cell outer membrane 
+ompC,7.048940857, Cell outer membrane; Multi-pass membrane protein.
+ompF,5.997607342, Cell outer membrane 
+ompN,5.953537471, Cell outer membrane; Multi-pass membrane protein.
+ompR,5.251444491, Cytoplasm.
+ompT,5.303714521, Cell outer membrane; Multi-pass membrane protein.
+ompW,6.250892308, Cell outer membrane.
+ompX,6.265542449, Cell outer membrane; Multi-pass membrane protein.
+oppA,6.454023954, Periplasm.
+oppF,4.2896919, Cell inner membrane; Peripheral membrane protein.
+orn,4.696014267, Cytoplasm 
+osmC,5.47061466, Cytoplasm.
+osmE,6.796690139, Cell inner membrane 
+osmY,5.899759928, Periplasm.
+otsA,3.462536074,Unknown
+oxyR,4.02880202,Unknown
+pal,6.193405944, Cell outer membrane 
+panB,6.100736164, Cytoplasm 
+panC,4.916268783, Cytoplasm 
+parC,3.448217545, Cell membrane; Peripheral membrane protein.
+parE,3.6263461,Unknown
+pck,4.926379239,Unknown
+pcm,4.770757515, Cytoplasm.
+pcnB,3.600256125,Unknown
+pdxB,4.602592689, Cytoplasm 
+pdxH,4.887708881,Unknown
+pdxJ,5.971588212, Cytoplasm.
+pdxK,3.910806559,Unknown
+pepA,7.130932705,Unknown
+pepB,5.561105425, Cytoplasm 
+pepD,4.672153287,Unknown
+pepN,5.147083327, Cell inner membrane; Peripheral membrane protein; Cytoplasmic side.
+pepP,5.584891165, Cytoplasm.
+pepQ,5.357276801,Unknown
+pepT,4.660983036, Cytoplasm 
+pfkA,4.292980738, Cytoplasm 
+pfkB,4.6444553,Unknown
+pflA,3.411854086, Cytoplasm.
+pflB,3.766163268, Cytoplasm.
+pfs,4.302266518,Unknown
+pgi,4.903756125, Cytoplasm 
+pgk,4.708895469, Cytoplasm.
+pgl,5.499820273,Unknown
+pgm,5.148363038, Cytoplasm 
+pheA,4.123922728, Cytoplasm 
+pheS,5.868966952, Cytoplasm.
+pheT,5.912855071, Cytoplasm.
+phnA,7.069024285,Unknown
+phnB,4.713548474,Unknown
+phoP,4.502163739, Cytoplasm 
+phoU,5.124064674, Cytoplasm 
+pitA,5.818386219, Cell inner membrane; Multi-pass membrane protein.
+pldA,5.339384449, Cell outer membrane 
+plsB,6.837909635, Cell inner membrane 
+plsC,4.924836852, Cell inner membrane 
+pmbA,4.803992459, Cytoplasm.
+pncB,3.91620614,Unknown
+pnp,5.603688191,Unknown
+pntA,6.33033589, Cell inner membrane; Multi-pass membrane protein.
+pntB,5.694816389, Cell inner membrane; Multi-pass membrane protein.
+polA,5.970945428,Unknown
+potA,6.260559759, Cell inner membrane 
+potD,5.481402295, Periplasm 
+potF,5.905432944, Periplasm 
+potG,5.685198597, Cell inner membrane 
+poxB,5.895199597, Cell membrane; Peripheral membrane protein.
+ppa,5.440690229, Cytoplasm 
+ppc,5.000798796,Unknown
+ppiA,6.238942174, Periplasm.
+ppiB,4.430199834, Cytoplasm.
+ppiC,5.066143769, Cytoplasm.
+ppiD,6.092551475, Cell inner membrane 
+ppk,6.315012861, Cell membrane 
+pps,4.988039621,Unknown
+ppx,3.158838361, Cell membrane 
+pqiB,5.706873209, Cell inner membrane 
+prc,5.605069717, Cell inner membrane; Peripheral membrane protein; Periplasmic side.
+prfA,5.66078182, Cytoplasm.
+prfB,6.554189354," Cytoplasm. Note=Recruited to the 70S ribosome by ArfA even in the absence of mRNA (PubMed:22922063, PubMed:25355516, PubMed:27934701). "
+prfC,5.900173865, Cytoplasm.
+prkB,4.461924584,Unknown
+prlC,4.810369781,Unknown
+prmA,4.406505848, Cytoplasm.
+prmB,4.564152106,Unknown
+proA,5.457840717, Cytoplasm 
+proB,5.225396069, Cytoplasm 
+proC,6.129894859, Cytoplasm 
+proP,4.639504027, Cell inner membrane 
+proQ,4.010914088, Cytoplasm 
+proS,5.601988048, Cytoplasm.
+prsA,5.535244276,Unknown
+psd,6.957770558, Cell membrane 
+pspA,5.389571041,Unknown
+pssA,7.154270785,Unknown
+pstB,5.177618825, Cell inner membrane; Peripheral membrane protein.
+pstS,5.725981511, Periplasm.
+pta,5.854834324, Cytoplasm 
+pth,6.163087589, Cytoplasm.
+ptrA,13.31480555, Periplasm.
+ptsA,5.671582056, Cytoplasm 
+ptsG,6.3857674, Cell inner membrane 
+ptsH,4.637924191, Cytoplasm.
+ptsI,5.368469384, Cytoplasm 
+ptsP,5.037741709, Cytoplasm 
+purA,5.181648124, Cytoplasm.
+purB,5.356378801,Unknown
+purC,5.56382995,Unknown
+purD,4.889850394,Unknown
+purE,5.295663797,Unknown
+purF,4.599135363,Unknown
+purH,5.519020866,Unknown
+purK,5.712570043,Unknown
+purL,4.949645877, Cytoplasm 
+purM,4.374804749, Cytoplasm.
+purN,4.790611658,Unknown
+purT,5.43261506,Unknown
+purU,6.080461588,Unknown
+pykA,6.014183428,Unknown
+pykF,5.457286775,Unknown
+pyrB,5.579664156,Unknown
+pyrC,5.714188354,Unknown
+pyrD,5.608070477, Cell membrane; Peripheral membrane protein.
+pyrF,5.030532135,Unknown
+pyrG,7.058943303,Unknown
+pyrH,6.284617799,Unknown
+pyrI,4.395556302,Unknown
+qmcA,3.376983454, Cell inner membrane 
+qor,4.961782528,Unknown
+queF,4.688310781, Cytoplasm 
+radA,4.931420773,Unknown
+rbbA,4.839754679, Cell inner membrane 
+rbfA,5.269731087, Cytoplasm 
+rbsA,5.564404848, Cell inner membrane 
+rbsB,5.806565732, Periplasm 
+rbsD,6.775448318, Cytoplasm 
+rcsB,3.407085733,Unknown
+rcsC,8.68216098, Cell inner membrane 
+rcsD,5.893324275, Cell inner membrane 
+rcsF,11.72375049, Cell outer membrane 
+rdgC,6.020390027," Cytoplasm, nucleoid."
+recD,-9.426721102,Unknown
+relE,3.281883715,Unknown
+rfaB,7.457260796,Unknown
+rfaD,5.198116901,Unknown
+rfaE,5.052477294,Unknown
+rfaF,6.042420676,Unknown
+rfaG,6.775494088,Unknown
+rfaI,5.243149319,Unknown
+rfaJ,6.671598139,Unknown
+rfaK,3.313460797,Unknown
+rfaQ,6.729927269,Unknown
+rffA,4.844544587,Unknown
+rffM,6.836521445,Unknown
+rhlB,5.15117423, Cytoplasm 
+rho,5.842839721,Unknown
+ribA,4.438212216,Unknown
+ribB,1.629122392, Cell membrane 
+ribC,5.507403362,Unknown
+ribD,5.689869495,Unknown
+ribE,6.345583281,Unknown
+ribF,5.398587542,Unknown
+rimJ,6.38243929, Cytoplasm.
+rimM,3.105432322, Cytoplasm 
+rlmB,5.218444575, Cytoplasm 
+rlmL,5.866086075, Cytoplasm 
+rlpA,4.945372266, Cell membrane 
+rlpB,6.251076763,Unknown
+rluB,5.04723786,Unknown
+rluD,5.173852783,Unknown
+rluF,3.649302883,Unknown
+rna,7.117266349, Periplasm. Cytoplasm. Note=RNase I (periplasmic) and RNase I* (cytoplasmic) appear to be isoforms apparently encoded by the same gene. The cytoplasmic form is less active towards natural polymer RNA.
+rnb,3.928726528, Cytoplasm.
+rnc,5.30997447, Cytoplasm 
+rne,5.155946005,Unknown
+rnr,4.664344088, Cytoplasm 
+rob,5.807815448,Unknown
+rpe,5.504407395,Unknown
+rpiA,4.496215584,Unknown
+rpiB,3.634027637,Unknown
+rpiR,4.739979666,Unknown
+rplA,5.379149564,Unknown
+rplB,6.085796096,Unknown
+rplC,5.825546054,Unknown
+rplD,5.418284523,Unknown
+rplE,5.847845931,Unknown
+rplF,5.154944382,Unknown
+rplI,5.321836165,Unknown
+rplJ,5.887173671,Unknown
+rplK,5.665128881,Unknown
+rplL,5.413654499,Unknown
+rplM,5.934940589,Unknown
+rplN,4.403186745,Unknown
+rplO,5.285894621,Unknown
+rplP,6.20125311,Unknown
+rplQ,5.865189657,Unknown
+rplR,6.63509786,Unknown
+rplS,6.335385399,Unknown
+rplT,5.287221865,Unknown
+rplU,6.367021316,Unknown
+rplV,5.288159482,Unknown
+rplW,6.399477494,Unknown
+rplX,4.827498105,Unknown
+rplY,6.634564553,Unknown
+rpmA,38.0786731,Unknown
+rpmC,4.632042433,Unknown
+rpmD,4.75888337,Unknown
+rpmE,6.21866792,Unknown
+rpmJ,7.075149615,Unknown
+rpoA,5.532560762,Unknown
+rpoB,4.730153937,Unknown
+rpoC,4.194803593,Unknown
+rpoD,4.300092277, Cytoplasm 
+rpoE,6.425822702, Cytoplasm 
+rpoN,2.770487985,Unknown
+rpoZ,3.59625735,Unknown
+rpsA,4.408455295, Cytoplasm 
+rpsB,4.476172807,Unknown
+rpsD,5.218146247,Unknown
+rpsE,4.830628528,Unknown
+rpsF,6.011360042,Unknown
+rpsG,5.557502857,Unknown
+rpsH,5.542334848,Unknown
+rpsI,6.312523475,Unknown
+rpsJ,5.751354976,Unknown
+rpsK,5.374406223,Unknown
+rpsM,16.55760243,Unknown
+rpsN,6.635401662,Unknown
+rpsO,7.278088562,Unknown
+rpsQ,5.833932427,Unknown
+rpsR,6.963532211,Unknown
+rpsS,7.57241613,Unknown
+rpsT,6.823702785,Unknown
+rpsU,4.721672307,Unknown
+rraA,5.348390394, Cytoplasm 
+rrmJ,4.340423367,Unknown
+rseB,8.469372109,Unknown
+rseP,3.523944752, Cell inner membrane 
+rsgA,7.778729864, Cytoplasm 
+rsmC,6.575197999, Cytoplasm 
+rssA,5.262144842,Unknown
+rssB,3.796067056,Unknown
+rstA,3.065224194, Cytoplasm 
+rsuA,5.013356028,Unknown
+rutA,1.072949099,Unknown
+ruvA,4.642985674, Cytoplasm 
+ruvB,2.233459289, Cytoplasm 
+sapA,5.608555471, Periplasm 
+sapF,4.169804671, Cell inner membrane 
+sbcB,4.873505565,Unknown
+sbmC,3.546071958, Cytoplasm.
+sdhA,6.071407175, Cell inner membrane 
+sdhB,5.138316025, Cell inner membrane 
+secA,6.692570084, Cell inner membrane; Peripheral membrane protein; Cytoplasmic side. Cytoplasm. Note=Distribution is 50-50.
+secB,5.438423908, Cytoplasm.
+secD,6.308972394, Cell inner membrane 
+secE,4.690520234, Cell inner membrane 
+secG,4.085417, Cell inner membrane; Multi-pass membrane protein.
+secY,4.731145619, Cell inner membrane; Multi-pass membrane protein.
+selB,5.588566344, Cytoplasm.
+selD,4.157975576,Unknown
+seqA,5.01124423, Cytoplasm 
+serA,4.819502679,Unknown
+serB,9.680802838,Unknown
+serC,4.667147918, Cytoplasm.
+serS,5.148784161, Cytoplasm 
+sixA,1.573952014,Unknown
+skp,6.245332876, Periplasm 
+slp,5.784134278, Cell outer membrane 
+slt,6.221245344, Periplasm. Note=Tightly associated with the murein sacculus.
+slyA,5.608443001,Unknown
+slyB,5.161581584, Cell outer membrane 
+slyD,4.624440518, Cytoplasm.
+smpB,7.668157626, Cytoplasm 
+sodA,5.558926324,Unknown
+sodB,5.287231619,Unknown
+sodC,6.048923092, Periplasm.
+sohA,3.521401548,Unknown
+sohB,7.459800632, Cell inner membrane; Single-pass membrane protein.
+solA,3.611224958,Unknown
+speA,4.373559852, Periplasm 
+speB,6.183808373,Unknown
+speC,4.866048529,Unknown
+speD,3.907380917,Unknown
+speE,5.232794465, Cytoplasm 
+speG,4.960541523, Cytoplasm 
+spoT,4.282234371, Cytoplasm 
+spoU,3.809284632,Unknown
+sppA,6.357682247, Cell inner membrane 
+srmB,4.845468939, Cytoplasm 
+ssb,25.48530246,Unknown
+sseA,5.618363179, Cytoplasm 
+sspA,4.70546692,Unknown
+sspB,8.097742412,Unknown
+sthA,4.602323187, Cytoplasm.
+stpA,5.587377693," Cytoplasm, nucleoid "
+sucA,4.978593667,Unknown
+sucB,5.405524872,Unknown
+sucC,4.885055463,Unknown
+sucD,5.074203407,Unknown
+sufC,5.534724839, Cytoplasm 
+sufI,5.902279048,Unknown
+suhB,5.352172994,Unknown
+surA,6.285276535,Unknown
+talA,5.685857097, Cytoplasm 
+talB,5.015468477, Cytoplasm 
+tas,6.414734327,Unknown
+tatA,5.414730851, Cell inner membrane 
+tdcE,3.484055089, Cytoplasm 
+tdcF,5.150803753,Unknown
+tdh,5.201944868, Cytoplasm 
+tehB,5.407194906,Unknown
+tesA,4.322715611, Periplasm 
+tesB,5.172221992,Unknown
+tgt,5.457691642,Unknown
+thiC,2.626579683,Unknown
+thiD,21.87003047,Unknown
+thiE,4.333868648,Unknown
+thiF,4.433847451,Unknown
+thiG,1.663898656, Cytoplasm.
+thiI,3.612848378, Cytoplasm.
+thiM,3.925834777,Unknown
+thrA,4.901964156,Unknown
+thrB,4.345061058, Cytoplasm 
+thrC,5.033053551,Unknown
+thrS,5.452137044, Cytoplasm 
+thyA,2.343250954, Cytoplasm 
+tiaE,4.27607472,Unknown
+tig,5.092563949, Cytoplasm 
+tilS,4.889848787, Cytoplasm 
+tktA,3.842049753,Unknown
+tktB,4.962787667,Unknown
+tldD,5.190873181,Unknown
+tmk,4.423027437,Unknown
+tnpX,4.557761733,Unknown
+tolA,3.390803061, Cell inner membrane 
+tolB,5.820497341,Unknown
+tolC,6.240265139, Cell outer membrane 
+tolQ,5.135367031, Cell inner membrane 
+tolR,6.337171551, Cell inner membrane 
+topA,5.464417369,Unknown
+tpiA,5.199180791, Cytoplasm 
+tpx,5.806019582,Unknown
+treF,2.947419113, Cytoplasm 
+trkD,6.047560172,Unknown
+trmE,4.153300526,Unknown
+trpA,4.70993677,Unknown
+trpB,4.675170245,Unknown
+trpC,4.583694144,Unknown
+trpD,4.054941776,Unknown
+trpE,4.429396458,Unknown
+trpS,5.019450122, Cytoplasm 
+truB,5.777223815,Unknown
+truD,5.638657545,Unknown
+trxA,6.396608773,Unknown
+trxB,4.574366718, Cytoplasm.
+trxC,2.600521397, Cytoplasm.
+tsf,4.969300094, Cytoplasm.
+tsx,6.258554236, Cell outer membrane 
+tufB,4.578779852,Unknown
+tyrA,3.961554506, Cytoplasm.
+tyrB,4.85083175, Cytoplasm.
+tyrR,5.090686103,Unknown
+tyrS,5.310138775, Cytoplasm 
+ubiB,5.635338501, Cell inner membrane 
+ubiD,4.776246689, Cell membrane 
+ubiE,7.914120986,Unknown
+ubiG,5.017262638,Unknown
+udk,5.154300537, Cytoplasm.
+udp,6.506858177, Cytoplasm.
+ugpB,7.434700087, Periplasm.
+ugpC,4.339754276, Cell inner membrane; Peripheral membrane protein.
+ugpQ,5.297097904, Cytoplasm 
+ung,5.83552896, Cytoplasm.
+upp,5.870029483,Unknown
+usg,5.036440588,Unknown
+ushA,5.625342841," Periplasm. Note=Exported from the cell, except a small proportion that is internally localized."
+uspE,5.350248005, Cytoplasm 
+uup,4.274780254,Unknown
+uvrC,4.710588861, Cytoplasm.
+uvrD,3.603096244,Unknown
+vacJ,6.941240207,Unknown
+valS,4.749690515, Cytoplasm.
+visC,3.740313373,Unknown
+wrbA,5.434788656,Unknown
+wzzE,6.040190519, Cell inner membrane 
+xthA,5.791766307,Unknown
+yaaA,2.685640752,Unknown
+yacC,4.567718014,Unknown
+yacF,4.187481266,Unknown
+yadG,8.026288677,Unknown
+yadR,2.214810557,Unknown
+yaeH,5.245293588,Unknown
+yafC,7.282882893,Unknown
+yafD,3.906222921, Cytoplasm 
+yafJ,5.981564324,Unknown
+yagA,0.817234595,Unknown
+yaiE,4.047720494,Unknown
+yaiW,5.750807837,Unknown
+yajC,5.684882076, Cell inner membrane 
+yajG,7.054210009, Cell membrane 
+yajL,4.990559456,Unknown
+yajO,3.687063014,Unknown
+yajQ,5.248581406,Unknown
+ybaB,4.202587021," Cytoplasm, nucleoid "
+ybaK,5.052224133, Cytoplasm 
+ybaS,6.005948701,Unknown
+ybbA,6.61148992,Unknown
+ybbL,5.462608457,Unknown
+ybbM,4.44672834,Unknown
+ybbN,5.52905937,Unknown
+ybbO,6.280877853,Unknown
+ybcJ,2.963684778,Unknown
+ybeB,4.586020739,Unknown
+ybeD,2.043069279,Unknown
+ybeL,4.355684601,Unknown
+ybeZ,4.193423079, Cytoplasm 
+ybfF,5.161865222,Unknown
+ybgA,4.428908102,Unknown
+ybgC,6.685132097, Cell inner membrane 
+ybgF,7.48385114,Unknown
+ybgI,4.907376946,Unknown
+ybgJ,5.848250209,Unknown
+ybgK,5.723251769,Unknown
+ybhC,5.766899536, Cell outer membrane 
+ybhG,7.42515593, Periplasm 
+ybhK,5.002023183, Cytoplasm 
+ybhL,7.336079806, Cell inner membrane; Multi-pass membrane protein.
+ybhO,2.546494477,Unknown
+ybhP,5.669809179,Unknown
+ybiB,5.019216386,Unknown
+ybiC,4.134121348,Unknown
+ybiS,6.274920971,Unknown
+ybiT,4.756221996,Unknown
+ybiV,4.5027353,Unknown
+ybjI,-13.44465005,Unknown
+ybjL,5.486836895, Cell membrane 
+ybjP,5.540375443, Cell membrane 
+ybjQ,4.920021586,Unknown
+ycaC,5.137633308,Unknown
+ycaR,3.851067047,Unknown
+ycbB,5.620994088, Membrane 
+ycbG,4.346958848,Unknown
+ycbL,3.180103675,Unknown
+ycbX,4.776577906,Unknown
+yccF,6.722842393, Cell inner membrane; Multi-pass membrane protein.
+yccJ,4.481604786,Unknown
+yccK,4.33803221,Unknown
+yccU,4.765642971,Unknown
+yccX,6.379272966,Unknown
+ycdW,6.170919916,Unknown
+ycdX,4.168429839,Unknown
+ycdY,5.19969841,Unknown
+yceB,6.493619275, Cell membrane 
+yceD,4.587068797,Unknown
+yceF,3.034445644, Cytoplasm 
+yceG,5.773477777,Unknown
+yceH,6.387925972,Unknown
+yceI,7.024571188, Periplasm 
+ycfD,6.985644201,Unknown
+ycfH,4.078064895,Unknown
+ycfM,5.420471435,Unknown
+ycfP,5.134217641,Unknown
+ycgB,-172.5409054,Unknown
+ycgK,6.532708519,Unknown
+ycgL,4.561565235,Unknown
+ycgM,5.502015547,Unknown
+ychF,4.256706381,Unknown
+ychN,5.646259185,Unknown
+yciE,3.636544302,Unknown
+yciF,5.620793212,Unknown
+yciK,5.162188638,Unknown
+yciM,8.084883606,Unknown
+yciO,5.959327372,Unknown
+ycjX,5.610655339,Unknown
+ydbK,5.404176818,Unknown
+ydcF,5.474391427,Unknown
+ydcL,6.56129262, Cell membrane 
+ydcS,6.370360909, Periplasm 
+ydcW,3.651662298,Unknown
+yddV,3.124987997,Unknown
+ydeI,7.042047205,Unknown
+ydeJ,5.013817371,Unknown
+ydfG,4.954319647,Unknown
+ydfT,5.808185887,Unknown
+ydfZ,3.610944796,Unknown
+ydgA,5.829213983, Cell inner membrane 
+ydgH,5.783585552,Unknown
+ydgJ,5.213726895,Unknown
+ydhF,4.799888402,Unknown
+ydhR,4.881079998,Unknown
+ydhS,13.55764354,Unknown
+ydiA,4.278385059,Unknown
+ydiJ,7.02007798,Unknown
+ydiO,5.81163544,Unknown
+ydiZ,4.143954297,Unknown
+ydjA,4.874916712,Unknown
+ydjN,6.592855864, Cell membrane 
+yeaB,5.030797451,Unknown
+yeaD,5.743584375,Unknown
+yeaG,3.301993743,Unknown
+yeaH,2.010821939,Unknown
+yeaJ,3.285232244, Cell inner membrane 
+yeaK,4.178175848,Unknown
+yeaY,6.483836231, Cell membrane 
+yebC,3.830495953, Cytoplasm 
+yebF,6.929889304, Secreted 
+yebG,4.294347587,Unknown
+yebR,4.724807206,Unknown
+yebT,23.03158915, Cell inner membrane 
+yebY,6.919726742,Unknown
+yecA,3.850151354,Unknown
+yecC,9.2865899, Cell inner membrane 
+yecD,6.417652778,Unknown
+yecO,2.652798094,Unknown
+yedD,6.579691515, Cell membrane 
+yedP,7.102579462, Cytoplasm 
+yeeI,1.452583559,Unknown
+yeeN,4.361440036, Cytoplasm 
+yeeX,7.110813473,Unknown
+yeeZ,4.963789737,Unknown
+yegP,6.961847297,Unknown
+yegQ,2.552713177,Unknown
+yegR,6.164678116,Unknown
+yehZ,6.219603319, Periplasm 
+yeiG,19.33344055,Unknown
+yeiP,5.618885344,Unknown
+yejF,6.178381714,Unknown
+yejK,28.00697966," Cytoplasm, nucleoid."
+yfaY,4.662241634,Unknown
+yfbH,3.485284363,Unknown
+yfbQ,4.936073563,Unknown
+yfbR,5.117895512, Cytoplasm 
+yfbT,4.198256454,Unknown
+yfbU,5.488625871,Unknown
+yfcD,3.768976318,Unknown
+yfcE,4.572691306,Unknown
+yfcF,5.38739465,Unknown
+yfcH,5.742523909,Unknown
+yfcY,6.525589049,Unknown
+yfcZ,3.580257156,Unknown
+yfdH,7.423653512, Cell inner membrane; Multi-pass membrane protein.
+yfdI,22.51136479, Cell membrane 
+yfeX,4.105397497, Cytoplasm 
+yfeY,5.278369602,Unknown
+yffB,5.698307329,Unknown
+yffS,3.862264881,Unknown
+yfgA,6.402677137,Unknown
+yfgC,5.793842381,Unknown
+yfgD,5.325076832,Unknown
+yfgG,3.107670332, Membrane 
+yfgL,5.7336405,Unknown
+yfgM,5.801517987, Membrane 
+yfhG,6.371041606,Unknown
+yfhM,5.031433589, Cell inner membrane 
+yfhQ,6.156319099,Unknown
+yfiD,1.994961872,Unknown
+yfiF,5.288964471,Unknown
+yfiH,5.66418621,Unknown
+yfiO,5.920811857,Unknown
+ygaD,5.490209498,Unknown
+ygaU,5.829248098,Unknown
+ygcF,4.45513243,Unknown
+ygdE,5.348940897,Unknown
+ygdH,6.062207599,Unknown
+ygdI,5.730578204, Cell membrane 
+ygdK,5.870630677,Unknown
+ygeA,4.094292315,Unknown
+ygeR,4.988620524, Cell inner membrane 
+ygfB,4.36736762,Unknown
+ygfK,4.721738851,Unknown
+ygfZ,4.752004292, Cytoplasm 
+yggE,6.182048841,Unknown
+yggG,5.863314787,Unknown
+yggJ,5.783229708,Unknown
+yggL,8.891009793,Unknown
+yggN,4.584716714,Unknown
+yggS,5.206287596,Unknown
+yggV,4.94243367,Unknown
+yghA,3.906209469,Unknown
+yghU,5.242181063,Unknown
+ygiB,4.751895895,Unknown
+ygiC,6.061847242,Unknown
+ygiF,5.401077895,Unknown
+ygiN,5.467893736,Unknown
+ygiW,5.843203416, Periplasm 
+ygjG,0.826200809,Unknown
+ygjR,3.928257874,Unknown
+yhaJ,5.902325321,Unknown
+yhbG,6.027362623,Unknown
+yhbJ,4.636860358,Unknown
+yhbN,6.798125893,Unknown
+yhbO,6.496102989, Cytoplasm 
+yhbY,6.621001112, Cytoplasm 
+yhcB,7.937200978, Cell inner membrane 
+yhcM,4.538277453,Unknown
+yhcO,4.913698414,Unknown
+yhdH,5.084800841,Unknown
+yhdP,5.431332108,Unknown
+yheO,4.398664491,Unknown
+yheS,3.061007568,Unknown
+yhgF,3.828011752,Unknown
+yhhF,4.913562476,Unknown
+yhhJ,7.340481544, Cell inner membrane; Multi-pass membrane protein.
+yhhM,6.545177393,Unknown
+yhhX,6.014360621,Unknown
+yhiQ,5.421967466,Unknown
+yhjG,5.259052442, Cell membrane 
+yhjJ,5.520238642, Periplasm 
+yhjK,5.853972562, Cell membrane 
+yiaF,5.075777465,Unknown
+yiaJ,5.415374883,Unknown
+yibF,4.79488136,Unknown
+yibK,6.444738561,Unknown
+yibN,7.829027819,Unknown
+yicC,4.945016888,Unknown
+yicH,5.278900599,Unknown
+yicJ,3.7753764, Cell inner membrane; Multi-pass membrane protein.
+yidA,3.880193265,Unknown
+yidC,6.903526843, Cell inner membrane 
+yidR,4.455737859,Unknown
+yieF,5.402307927,Unknown
+yifE,3.904701269,Unknown
+yigI,3.94682159,Unknown
+yigP,15.42547496,Unknown
+yihA,4.151322663,Unknown
+yihI,4.790447295,Unknown
+yiiD,4.476617663,Unknown
+yiiM,5.914339848,Unknown
+yiiQ,3.704894712,Unknown
+yiiT,2.732945271,Unknown
+yiiU,5.930356194,Unknown
+yijP,8.806010471,Unknown
+yjaG,3.445595695,Unknown
+yjbJ,4.552246258,Unknown
+yjbQ,5.276610324,Unknown
+yjbR,6.369451562,Unknown
+yjcD,6.277104077,Unknown
+yjdC,4.642241341,Unknown
+yjeE,4.336709953,Unknown
+yjeF,5.478532105,Unknown
+yjfO,5.372073305,Unknown
+yjgA,3.716258423, Cytoplasm 
+yjgB,5.856422779,Unknown
+yjgF,5.565966362,Unknown
+yjgM,5.184999894,Unknown
+yjgP,6.153835109,Unknown
+yjgQ,5.71071688,Unknown
+yjgR,5.275532709,Unknown
+yjhT,7.162188995,Unknown
+yjhU,6.678715541,Unknown
+yjjK,5.171941209,Unknown
+yjjV,7.38833526,Unknown
+yjjX,5.223431892,Unknown
+ykgC,5.007854841,Unknown
+yliJ,5.216984382,Unknown
+ynbE,2.467892209,Unknown
+yncA,5.373169774,Unknown
+yncB,5.801388762,Unknown
+yncE,4.645546584,Unknown
+yneH,6.09667019,Unknown
+yneI,3.990074003,Unknown
+ynfK,2.773570868,Unknown
+ynfM,2.194029151, Cell inner membrane; Multi-pass membrane protein.
+ynhG,5.007320715, Periplasm 
+yniA,4.376166133,Unknown
+yniB,4.783147581, Cell membrane 
+yniC,5.367206079,Unknown
+ynjA,6.026521911,Unknown
+yoaB,4.997420196,Unknown
+yoaE,6.807103626, Cell inner membrane; Multi-pass membrane protein.
+yohF,5.289970509,Unknown
+yohN,7.147269883,Unknown
+ypfH,2.842039267,Unknown
+ypfJ,5.835036892, Membrane 
+ypfN,5.099787822, Cell membrane 
+yqcA,6.011315284,Unknown
+yqgE,4.448311164,Unknown
+yqhD,5.571732613,Unknown
+yqiC,5.819800828, Cytoplasm 
+yqjD,4.99892647, Cell inner membrane 
+yqjE,7.227896266, Cell inner membrane; Multi-pass membrane protein.
+yqjG,9.615497212,Unknown
+yqjI,4.211632358,Unknown
+yqjK,6.547291792,Unknown
+yraL,6.288996951,Unknown
+yraM,6.30717097,Unknown
+yraP,5.798757634, Periplasm 
+yraR,5.193072949,Unknown
+yrbB,7.211217833,Unknown
+yrbC,6.571960911,Unknown
+yrbD,6.867497807,Unknown
+yrbF,5.967194645,Unknown
+yrbK,7.246045954,Unknown
+yrdA,5.541594609,Unknown
+yrdC,5.026304945,Unknown
+ytfB,8.756818272, Cell inner membrane 
+ytfM,5.619617979,Unknown
+ytfN,4.949803997,Unknown
+ytfP,4.353127324,Unknown
+zapA,6.031056182, Cytoplasm 
+zipA,7.136185446, Cell inner membrane 
+zwf,6.543814551,Unknown

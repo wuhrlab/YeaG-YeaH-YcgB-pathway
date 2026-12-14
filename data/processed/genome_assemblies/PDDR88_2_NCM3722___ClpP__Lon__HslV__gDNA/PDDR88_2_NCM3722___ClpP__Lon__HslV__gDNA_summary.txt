@@ -1,0 +1,10 @@
+|                           |                  |
+|:--------------------------|:-----------------|
+| Total bp sequenced        | 1,411,859,074 bp |
+| Total number of reads     | 444,075 reads    |
+| Longest read              | 79,718 bp        |
+| Raw coverage              | 297x             |
+| Assembled coverage        | 94x              |
+| Genome size (Mb)          | 4.7 Mb           |
+| Number of contigs         | 2 contigs        |
+| Number of genes annotated | 4,769 genes      |

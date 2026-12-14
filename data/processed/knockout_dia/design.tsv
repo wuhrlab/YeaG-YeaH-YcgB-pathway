@@ -1,0 +1,25 @@
+run	group	strain	condition	rep	label_at_acquisition	swap_evidence
+TGR_20521	WT_N	WT	N	1	WT_N	
+TGR_20522	WT_N	WT	N	2	WT_N	
+TGR_20523	WT_N	WT	N	3	WT_N	
+TGR_20525	WT_C	WT	C	1	WT_C	
+TGR_20526	WT_C	WT	C	2	WT_C	
+TGR_20527	WT_C	WT	C	3	WT_C	
+TGR_20533	dyeaG_N	dyeaG	N	1	dyeaG_N	
+TGR_20534	dyeaG_N	dyeaG	N	2	dyeaG_N	
+TGR_20535	K116A_N	yeaG_K116A	N	1	dyeaG_N	full-length YeaG at WT level; QILYLLGPVGGGK (104-116, spans K116) absent = K116A signature
+TGR_20539	dyeaG_C	dyeaG	C	1	dyeaG_C	
+TGR_20540	dyeaG_C	dyeaG	C	2	dyeaG_C	
+TGR_20541	dyeaG_C	dyeaG	C	3	dyeaG_C	
+TGR_20547	dycgB_N	dycgB	N	1	dycgB_N	
+TGR_20548	dycgB_N	dycgB	N	2	dycgB_N	
+TGR_20549	dycgB_N	dycgB	N	3	dycgB_N	
+TGR_20551	dyeaH_N	dyeaH	N	1	dyeaH_N	
+TGR_20552	dyeaH_N	dyeaH	N	2	dyeaH_N	
+TGR_20553	dyeaH_N	dyeaH	N	3	dyeaH_N	
+TGR_20557	dyeaG_N	dyeaG	N	3	K116A_N	YeaG at noise floor (2 precursors) like the other dyeaG runs
+TGR_20558	K116A_N	yeaG_K116A	N	2	K116A_N	
+TGR_20559	K116A_N	yeaG_K116A	N	3	K116A_N	
+TGR_20565	K426A_N	yeaG_K426A	N	1	K426A_N	
+TGR_20566	K426A_N	yeaG_K426A	N	2	K426A_N	
+TGR_20567	K426A_N	yeaG_K426A	N	3	K426A_N	

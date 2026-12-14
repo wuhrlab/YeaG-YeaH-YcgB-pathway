@@ -1,0 +1,171 @@
+{
+ "model": "cofold/outputs/ring_ternary/ring__611/seed-1_sample-0/ring__611_seed-1_sample-0_model.cif",
+ "kept": {
+  "subunit": "C",
+  "ce_rmsd": 5.42,
+  "ce_len": 168,
+  "ring_rms": 20.65,
+  "partner_dist": 13.0,
+  "axis_angle": 26.4
+ },
+ "registers": [
+  {
+   "subunit": "A",
+   "ce_rmsd": 5.41,
+   "ce_len": 168,
+   "ring_rms": 19.0,
+   "partner_dist": 20.9,
+   "axis_angle": 23.0
+  },
+  {
+   "subunit": "B",
+   "ce_rmsd": 5.43,
+   "ce_len": 168,
+   "ring_rms": 20.13,
+   "partner_dist": 13.2,
+   "axis_angle": 25.4
+  },
+  {
+   "subunit": "C",
+   "ce_rmsd": 5.42,
+   "ce_len": 168,
+   "ring_rms": 20.65,
+   "partner_dist": 13.0,
+   "axis_angle": 26.4
+  },
+  {
+   "subunit": "D",
+   "ce_rmsd": 5.4,
+   "ce_len": 168,
+   "ring_rms": 21.06,
+   "partner_dist": 21.5,
+   "axis_angle": 26.9
+  },
+  {
+   "subunit": "E",
+   "ce_rmsd": 5.7,
+   "ce_len": 168,
+   "ring_rms": 18.92,
+   "partner_dist": 25.0,
+   "axis_angle": 22.7
+  },
+  {
+   "subunit": "F",
+   "ce_rmsd": 5.45,
+   "ce_len": 168,
+   "ring_rms": 19.6,
+   "partner_dist": 26.1,
+   "axis_angle": 24.2
+  }
+ ],
+ "norD_above_ring_A": 21.4,
+ "yeaH_centroid_above_ring_A": 19.0,
+ "ycgB_centroid_above_ring_A": 47.8,
+ "ycgB_left_of_axis_A": 58.3,
+ "angstrom_per_pixel": 0.13658,
+ "midas_pixel": [
+  863.7,
+  468.9
+ ],
+ "ycgb_site_pixel": [
+  394.0,
+  500.7
+ ],
+ "exp_width_A": 108.4,
+ "exp_height_A": 87.1,
+ "exp_residues_per_ring_subunit": 268,
+ "pred_width_A": 176.0,
+ "pred_height_A": 155.1,
+ "pred_residues_per_ring_subunit": 644,
+ "image_px": [
+  1600,
+  1500
+ ],
+ "tpkb_file": "structure/tpkb_comparison/9xiq.cif",
+ "tpkb_width_A": 150.0,
+ "tpkb_height_A": 79.5,
+ "tpkb_residues_per_ring_subunit": 516,
+ "tpkb_box_px": [
+  291.3,
+  1389.5,
+  575.4,
+  1157.4
+ ],
+ "tpkb_not_drawn": "six AMP-PNP (ANP 701, one per subunit) removed; residues 516-668 are not in the deposited model",
+ "tpkb_placement": {
+  "on": "YeaG chains A-F of the predicted assembly as it stands in this frame",
+  "ce_tpkb_chain_A_on_yeag_chain_A": {
+   "rmsd_A": 3.52,
+   "aligned_residues": 464
+  },
+  "residue_pairs_per_subunit": 464,
+  "tpkb_residues_paired": "4-511",
+  "yeag_residues_paired": "1-482",
+  "registers": [
+   {
+    "tpkb_chain_A_on_yeag_chain": "A",
+    "yeag_chains_for_tpkb_ABCDEF": "AFEDCB",
+    "rmsd_ring_fit_A": 9.402
+   },
+   {
+    "tpkb_chain_A_on_yeag_chain": "B",
+    "yeag_chains_for_tpkb_ABCDEF": "BAFEDC",
+    "rmsd_ring_fit_A": 9.403
+   },
+   {
+    "tpkb_chain_A_on_yeag_chain": "C",
+    "yeag_chains_for_tpkb_ABCDEF": "CBAFED",
+    "rmsd_ring_fit_A": 9.402
+   },
+   {
+    "tpkb_chain_A_on_yeag_chain": "D",
+    "yeag_chains_for_tpkb_ABCDEF": "DCBAFE",
+    "rmsd_ring_fit_A": 9.402
+   },
+   {
+    "tpkb_chain_A_on_yeag_chain": "E",
+    "yeag_chains_for_tpkb_ABCDEF": "EDCBAF",
+    "rmsd_ring_fit_A": 9.403
+   },
+   {
+    "tpkb_chain_A_on_yeag_chain": "F",
+    "yeag_chains_for_tpkb_ABCDEF": "FEDCBA",
+    "rmsd_ring_fit_A": 9.402
+   }
+  ],
+  "register_kept": {
+   "tpkb_chain_A_on_yeag_chain": "A",
+   "yeag_chains_for_tpkb_ABCDEF": "AFEDCB",
+   "rmsd_ring_fit_A": 9.402
+  },
+  "residual_rmsd_A": 9.4,
+  "residual_ca_pairs": 2784,
+  "residual_note": "CA atoms of the CE residue pairs of one subunit taken in all six subunits, TpkB ring on YeaG ring as rigid bodies, after the centre/axis correction; no pair rejected",
+  "correction": {
+   "axis_angle_deg": 0.261,
+   "centre_shift_A": 0.0
+  },
+  "ring_centre_offset_after_A": 0.0,
+  "ring_axis_angle_after_deg": 0.0,
+  "axial_position_correlation_of_paired_residues": 0.97,
+  "frame": "ring centre and axis from the centroids of the paired residues of each subunit",
+  "paired_residue_centre_of_the_yeag_ring_relative_to_the_all_residue_centre_A": {
+   "along_the_axis": -8.0,
+   "across_the_axis": 0.1
+  }
+ },
+ "checks": {
+  "existing_json_reproduced": true,
+  "existing_renders_reproduced": {
+   "panelB_exp_matched": {
+    "md5_existing": "2a68535e9bb02d3628965073d9edb25b",
+    "md5_rendered_again": "2a68535e9bb02d3628965073d9edb25b"
+   },
+   "panelB_pred_matched": {
+    "md5_existing": "bfd37b12917b6e700f804aaa318bb45f",
+    "md5_rendered_again": "bfd37b12917b6e700f804aaa318bb45f"
+   }
+  },
+  "note": "the view was rebuilt with the code of render_panelB_matched.py; both existing pictures were rendered again from it and are identical files; the figure uses the two existing pictures and assets/panelB_tpkb_matched.png"
+ }
+}

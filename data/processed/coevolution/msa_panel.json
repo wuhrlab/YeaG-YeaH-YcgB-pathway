@@ -1,0 +1,141 @@
+{
+ "n_species_paired": 2000,
+ "n_species_common": 5012,
+ "yeaG_nseq": 7975,
+ "ycgB_nseq": 8856,
+ "score_top50": 0.31089088320732117,
+ "yeaG_col": 317,
+ "ycgB_col": 73,
+ "ycgB_col_contrast": 68,
+ "mi_top": 0.39850133657455444,
+ "mi_contrast": -0.01725432276725769,
+ "mi_median": -0.0019068345427513123,
+ "combos": [
+  {
+   "a": "N",
+   "b": "S",
+   "n": 1698,
+   "frac": 0.8650025471217524,
+   "expected": 0.7748084857692061
+  },
+  {
+   "a": "M",
+   "b": "R",
+   "n": 164,
+   "frac": 0.08354559347936831,
+   "expected": 0.008305718969556251
+  }
+ ],
+ "rows": [
+  {
+   "species": "E. coli",
+   "taxid": "562",
+   "yeaG": "NNKNNEAFL",
+   "yeaG_hit": 4,
+   "ycgB": "YPHWSFGKK",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GMPINYPHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "B. pumilus",
+   "taxid": "1408",
+   "yeaG": "SNKKNEALH",
+   "yeaG_hit": 4,
+   "ycgB": "FSHWSFGKQ",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GMPTRFSHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "H. alkaliphila",
+   "taxid": "272774",
+   "yeaG": "NNRNNEAFL",
+   "yeaG_hit": 4,
+   "ycgB": "YHHWSFGKQ",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GMPVGYHHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "S. aestuariiviva",
+   "taxid": "1510459",
+   "yeaG": "NNKNNEAFI",
+   "yeaG_hit": 4,
+   "ycgB": "YNHWSYGKQ",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GMPIGYNHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "P. syringae",
+   "taxid": "1357279",
+   "yeaG": "NNKNNEAFI",
+   "yeaG_hit": 4,
+   "ycgB": "YHHWSYGKH",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GMPLGYHHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "M. hawassense",
+   "taxid": "1209954",
+   "yeaG": "NNKNNEAFL",
+   "yeaG_hit": 4,
+   "ycgB": "YRHWSFGKH",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GMPLMYRHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "H. larsenii",
+   "taxid": "797299",
+   "yeaG": "GDEKMEAFN",
+   "yeaG_hit": 4,
+   "ycgB": "YPHWRWGMQ",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GFQSRYPHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "H. tropicale",
+   "taxid": "1765655",
+   "yeaG": "GDEKMEAFN",
+   "yeaG_hit": 4,
+   "ycgB": "YPHWRWGMN",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GFQRRYPHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "P. ephydatiae",
+   "taxid": "2528019",
+   "yeaG": "SNEFMEALR",
+   "yeaG_hit": 4,
+   "ycgB": "YPHWRFGAE",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GFPTRYPHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "C. apiculatus",
+   "taxid": "1192034",
+   "yeaG": "SNEFMEALR",
+   "yeaG_hit": 4,
+   "ycgB": "YPHWRWGME",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GFPSRYPHW",
+   "ycgB_ctrl_hit": 4
+  },
+  {
+   "species": "M. silvanus",
+   "taxid": "526227",
+   "yeaG": "ANEFMEALR",
+   "yeaG_hit": 4,
+   "ycgB": "YPHWRWGSE",
+   "ycgB_hit": 4,
+   "ycgB_ctrl": "GFPRRYPHW",
+   "ycgB_ctrl_hit": 4
+  }
+ ]
+}

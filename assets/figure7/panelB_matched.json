@@ -1,0 +1,80 @@
+{
+ "model": "cofold/outputs/ring_ternary/ring__611/seed-1_sample-0/ring__611_seed-1_sample-0_model.cif",
+ "kept": {
+  "subunit": "C",
+  "ce_rmsd": 5.42,
+  "ce_len": 168,
+  "ring_rms": 20.65,
+  "partner_dist": 13.0,
+  "axis_angle": 26.4
+ },
+ "registers": [
+  {
+   "subunit": "A",
+   "ce_rmsd": 5.41,
+   "ce_len": 168,
+   "ring_rms": 19.0,
+   "partner_dist": 20.9,
+   "axis_angle": 23.0
+  },
+  {
+   "subunit": "B",
+   "ce_rmsd": 5.43,
+   "ce_len": 168,
+   "ring_rms": 20.13,
+   "partner_dist": 13.2,
+   "axis_angle": 25.4
+  },
+  {
+   "subunit": "C",
+   "ce_rmsd": 5.42,
+   "ce_len": 168,
+   "ring_rms": 20.65,
+   "partner_dist": 13.0,
+   "axis_angle": 26.4
+  },
+  {
+   "subunit": "D",
+   "ce_rmsd": 5.4,
+   "ce_len": 168,
+   "ring_rms": 21.06,
+   "partner_dist": 21.5,
+   "axis_angle": 26.9
+  },
+  {
+   "subunit": "E",
+   "ce_rmsd": 5.7,
+   "ce_len": 168,
+   "ring_rms": 18.92,
+   "partner_dist": 25.0,
+   "axis_angle": 22.7
+  },
+  {
+   "subunit": "F",
+   "ce_rmsd": 5.45,
+   "ce_len": 168,
+   "ring_rms": 19.6,
+   "partner_dist": 26.1,
+   "axis_angle": 24.2
+  }
+ ],
+ "norD_above_ring_A": 21.4,
+ "yeaH_centroid_above_ring_A": 19.0,
+ "ycgB_centroid_above_ring_A": 47.8,
+ "ycgB_left_of_axis_A": 58.3,
+ "angstrom_per_pixel": 0.13658,
+ "midas_pixel": [
+  863.7,
+  468.9
+ ],
+ "ycgb_site_pixel": [
+  394.0,
+  500.7
+ ],
+ "exp_width_A": 108.4,
+ "exp_height_A": 87.1,
+ "exp_residues_per_ring_subunit": 268,
+ "pred_width_A": 176.0,
+ "pred_height_A": 155.1,
+ "pred_residues_per_ring_subunit": 644
+}
